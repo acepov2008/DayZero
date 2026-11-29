@@ -1,0 +1,3 @@
+Хэш SHA256 C:\Users\Alex\Documents\GitHub\DayZero\kit\Scripts\MAS_AIO.cmd:
+91a42679166fe560343ca50b90ac1a91f9ba01cf5f7da99c4f670969cae81429
+CertUtil: -hashfile — команда успешно выполнена.

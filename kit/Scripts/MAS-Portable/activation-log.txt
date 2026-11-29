@@ -1,0 +1,28 @@
+[29.11.2026 19:01:01,84] === Activation started ===
+[29.11.2026 19:01:01,84] Host: DESKTOP-GQ0MS4I / User: Alex
+[29.11.2026 19:01:01,85] Source: C:\Users\Alex\Documents\GitHub\DayZero\kit\Scripts\MAS-Portable\
+[29.11.2026 19:01:01,85] Work: C:\Users\Alex\AppData\Local\Temp\MASPortable
+[29.11.2026 19:01:02,28] Engine hash verified.
+[29.11.2026 19:01:02,28] Engine staged.
+[29.11.2026 19:01:03,10] OS: Майкрософт Windows 10 Домашняя (build 19045, type 1)
+[29.11.2026 19:01:03,52] Network: online
+[29.11.2026 19:01:11,19] Windows already licensed, skipping.
+[29.11.2026 19:01:11,92] Office already licensed, skipping.
+[29.11.2026 19:01:11,93] --- Final ---
+[29.11.2026 19:01:18,81] Windows: licensed
+[29.11.2026 19:01:19,54] Office: licensed
+[29.11.2026 19:01:19,55] === Finished, code 0 ===
+[29.11.2026 19:02:55,41] === Activation started ===
+[29.11.2026 19:02:55,41] Host: DESKTOP-GQ0MS4I / User: Alex
+[29.11.2026 19:02:55,42] Source: C:\Users\Alex\Documents\GitHub\DayZero\kit\Scripts\MAS-Portable\
+[29.11.2026 19:02:55,42] Work: C:\Users\Alex\AppData\Local\Temp\MASPortable
+[29.11.2026 19:02:55,79] Engine hash verified.
+[29.11.2026 19:02:55,80] Engine staged.
+[29.11.2026 19:02:56,50] OS: Майкрософт Windows 10 Домашняя (build 19045, type 1)
+[29.11.2026 19:02:56,61] Network: online
+[29.11.2026 19:03:04,34] Windows already licensed, skipping.
+[29.11.2026 19:03:05,08] Office already licensed, skipping.
+[29.11.2026 19:03:05,08] --- Final ---
+[29.11.2026 19:03:12,25] Windows: licensed
+[29.11.2026 19:03:12,96] Office: licensed
+[29.11.2026 19:03:12,96] === Finished, code 0 ===
